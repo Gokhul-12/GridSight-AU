@@ -1,0 +1,17 @@
+.venv/
+.DS_Store
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+data/raw/
+data/processed/
+data/bronze/
+data/lake/
+data/live/
+data/model/
+artifacts/
+output/
+resume/
+docs/Portfolio_Project_Case_Studies.tex
+
